@@ -1,0 +1,33 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "tacz:weapon.fire": {
+      "category": "player",
+      "sounds": [{"name": "sounds/weapons/m4a1_fire", "volume": 0.85}]
+    },
+    "tacz:weapon.fire_suppressed": {
+      "category": "player",
+      "sounds": [{"name": "sounds/weapons/m4a1_suppressed", "volume": 0.55}]
+    },
+    "tacz:weapon.dry_fire": {
+      "category": "player",
+      "sounds": [{"name": "sounds/weapons/dry_fire", "volume": 0.7}]
+    },
+    "tacz:reload.mag_out": {
+      "category": "player",
+      "sounds": [{"name": "sounds/weapons/mag_out", "volume": 0.75}]
+    },
+    "tacz:reload.mag_in": {
+      "category": "player",
+      "sounds": [{"name": "sounds/weapons/mag_in", "volume": 0.75}]
+    },
+    "tacz:reload.bolt_release": {
+      "category": "player",
+      "sounds": [{"name": "sounds/weapons/bolt_release", "volume": 0.75}]
+    },
+    "tacz:weapon.shell_drop": {
+      "category": "player",
+      "sounds": [{"name": "sounds/weapons/shell_drop", "volume": 0.55}]
+    }
+  }
+}

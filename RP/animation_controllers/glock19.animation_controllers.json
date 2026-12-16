@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.tacz.glock19": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {"animations": ["m4a1_idle"], "transitions": [{"canted_aim": "query.is_sneaking"}, {"ads": "query.is_using_item"}]},
+        "ads": {"animations": ["m4a1_ads"], "transitions": [{"idle": "!query.is_using_item"}]},
+        "canted_aim": {"animations": ["m4a1_canted"], "transitions": [{"idle": "!query.is_sneaking"}]},
+        "shoot": {"animations": ["m4a1_shoot"], "transitions": [{"idle": "query.all_animations_finished"}]},
+        "reload_tactical": {"animations": ["m4a1_reload_tactical"], "transitions": [{"idle": "query.all_animations_finished"}]},
+        "reload_empty": {"animations": ["m4a1_reload_empty"], "transitions": [{"idle": "query.all_animations_finished"}]},
+        "inspect": {"animations": ["m4a1_inspect"], "transitions": [{"idle": "query.all_animations_finished"}]}
+      }
+    }
+  }
+}

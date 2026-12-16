@@ -1,0 +1,32 @@
+{
+  "namespace": "hud",
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "tacz_hud_hint@hud.tacz_hud_hint": {}
+          }
+        ]
+      }
+    ]
+  },
+  "tacz_hud_hint": {
+    "type": "panel",
+    "size": ["100%", "100%"],
+    "controls": [
+      {
+        "tacz_control_hint": {
+          "type": "label",
+          "anchor_from": "bottom_right",
+          "anchor_to": "bottom_right",
+          "offset": [-8, -8],
+          "size": [180, 18],
+          "text": "Use: Fire  |  !tacz reload: Reload"
+        }
+      }
+    ]
+  }
+}

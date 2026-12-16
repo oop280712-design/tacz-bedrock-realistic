@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "tacz:m4a1",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/m4a1"
+      },
+      "geometry": {
+        "default": "geometry.tacz.m4a1"
+      },
+      "animations": {
+        "weapon_state": "controller.animation.tacz.m4a1"
+      },
+      "scripts": {
+        "animate": ["weapon_state"]
+      },
+      "render_controllers": ["controller.render.item_default"]
+    }
+  }
+}

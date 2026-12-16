@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TaCZ Bedrock Realistic BP",
+    "description": "Script-driven firearms gameplay for Bedrock Edition.",
+    "uuid": "8bd578e5-755b-421a-a930-ef314a8a0d8c",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 80]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "66ddf897-3d04-4a88-bb48-19be740d32ce",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "a1b3d730-9262-4191-a716-4bac7b5ce1f0",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "d44bf530-80b1-42b8-ae0c-22f7ddde6973",
+      "version": [1, 0, 0]
+    }
+  ]
+}

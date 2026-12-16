@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tacz:glock19"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [" I ", "RIG", " I "],
+    "key": {
+      "I": {"item": "minecraft:iron_ingot"},
+      "R": {"item": "minecraft:iron_nugget"},
+      "G": {"item": "minecraft:gold_ingot"}
+    },
+    "result": {"item": "tacz:glock19", "count": 1}
+  }
+}

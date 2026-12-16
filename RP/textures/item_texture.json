@@ -1,0 +1,10 @@
+{
+  "resource_pack_name": "tacz_bedrock_realistic",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "m4a1": {"textures": "textures/items/iron_sword"},
+    "glock19": {"textures": "textures/items/iron_sword"},
+    "ammo_556": {"textures": "textures/items/gold_nugget"},
+    "ammo_9mm": {"textures": "textures/items/iron_nugget"}
+  }
+}

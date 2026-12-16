@@ -1,0 +1,13 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "m4a1_idle": {"loop": true, "animation_length": 1, "bones": {"root": {"position": [0, 0, 0]}}},
+    "m4a1_sprint": {"loop": true, "animation_length": 0.4, "bones": {"root": {"rotation": [12, 0, -18]}}},
+    "m4a1_ads": {"loop": true, "animation_length": 0.25, "bones": {"root": {"position": [0, 0.2, -0.4]}}},
+    "m4a1_canted": {"loop": true, "animation_length": 0.25, "bones": {"root": {"rotation": [0, 0, 45]}}},
+    "m4a1_shoot": {"animation_length": 0.12, "bones": {"bolt": {"position": [0, 0, 1], "keyframes": {"0.12": [0, 0, 0]}}, "root": {"position": [0, 0, 0.3], "keyframes": {"0.12": [0, 0, 0]}}}},
+    "m4a1_reload_tactical": {"animation_length": 1.1, "bones": {"magazine": {"position": [0, -4, 0], "keyframes": {"0.5": [0, 0, 0]}}}},
+    "m4a1_reload_empty": {"animation_length": 1.5, "bones": {"magazine": {"position": [0, -4, 0], "keyframes": {"0.65": [0, 0, 0]}}, "charging_handle": {"position": [0, 0, 1], "keyframes": {"1.2": [0, 0, 0]}}}},
+    "m4a1_inspect": {"animation_length": 1.4, "bones": {"root": {"rotation": [10, 0, -22], "keyframes": {"1.4": [0, 0, 0]}}}}
+  }
+}

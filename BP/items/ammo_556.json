@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:item": {
+    "description": {
+      "identifier": "tacz:ammo_556",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "5.56x45mm Ammunition"
+      },
+      "minecraft:icon": "ammo_556",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

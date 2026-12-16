@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "tacz:glock19",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/glock19"
+      },
+      "geometry": {
+        "default": "geometry.tacz.glock19"
+      },
+      "animations": {
+        "weapon_state": "controller.animation.tacz.glock19"
+      },
+      "scripts": {
+        "animate": ["weapon_state"]
+      },
+      "render_controllers": ["controller.render.item_default"]
+    }
+  }
+}

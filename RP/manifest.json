@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TaCZ Bedrock Realistic RP",
+    "description": "First-person weapon templates, sounds, particles, and HUD styling.",
+    "uuid": "d44bf530-80b1-42b8-ae0c-22f7ddde6973",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 80]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "cab430f5-e831-463f-a157-679e4aa98e8f",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "8bd578e5-755b-421a-a930-ef314a8a0d8c",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tacz:ammo_556"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["IGI", "IRI", "IGI"],
+    "key": {
+      "I": {"item": "minecraft:iron_nugget"},
+      "G": {"item": "minecraft:gold_nugget"},
+      "R": {"item": "minecraft:gunpowder"}
+    },
+    "result": {"item": "tacz:ammo_556", "count": 16}
+  }
+}
