@@ -1,29 +1,67 @@
-name: Build Bedrock Add-on
+name: Build Bedrock Add-on (.zip with .mcaddon)
 
 on:
   push:
+    branches:
+      - main
+      - master
     tags:
-      - "v*"
+      - 'v*'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  package:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Package packs
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package .mcaddon inside .zip
         run: |
-          cd BP && zip -qr ../bp.mcpack . && cd ..
-          cd RP && zip -qr ../rp.mcpack . && cd ..
-          zip -q TaCZ_Bedrock.mcaddon bp.mcpack rp.mcpack
-      - name: Publish release assets
+          mkdir -p dist out
+
+          # แพ็ก Behavior Pack
+          if [ -d "BP" ]; then
+            (cd BP && zip -r ../dist/bp.mcpack .)
+          elif [ -d "behavior_pack" ]; then
+            (cd behavior_pack && zip -r ../dist/bp.mcpack .)
+          else
+            echo "Error: ไม่พบโฟลเดอร์ BP หรือ behavior_pack" && exit 1
+          fi
+
+          # แพ็ก Resource Pack
+          if [ -d "RP" ]; then
+            (cd RP && zip -r ../dist/rp.mcpack .)
+          elif [ -d "resource_pack" ]; then
+            (cd resource_pack && zip -r ../dist/rp.mcpack .)
+          else
+            echo "Error: ไม่พบโฟลเดอร์ RP หรือ resource_pack" && exit 1
+          fi
+
+          # ตั้งชื่อเวอร์ชัน
+          VERSION="${GITHUB_REF_NAME}"
+          if [[ "$GITHUB_REF_TYPE" != "tag" ]]; then
+            VERSION="dev-${GITHUB_SHA::7}"
+          fi
+
+          # สร้างไฟล์ .mcaddon แล้วแพ็กใส่ .zip อีกชั้น
+          (cd dist && zip -r "../out/TaCZ_Bedrock_${VERSION}.mcaddon" bp.mcpack rp.mcpack)
+          (cd out && zip -r "../TaCZ_Bedrock_${VERSION}.zip" "TaCZ_Bedrock_${VERSION}.mcaddon")
+
+          ls -lh TaCZ_Bedrock_*.zip
+
+      - name: Upload .zip Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TaCZ-Bedrock-Addon-Zip
+          path: TaCZ_Bedrock_*.zip
+          compression-level: 0
+
+      - name: Create GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: |
-            bp.mcpack
-            rp.mcpack
-            TaCZ_Bedrock.mcaddon
+          files: TaCZ_Bedrock_*.zip
