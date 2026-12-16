@@ -1,1 +1,29 @@
+name: Build Bedrock Add-on
 
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package packs
+        run: |
+          cd BP && zip -qr ../bp.mcpack . && cd ..
+          cd RP && zip -qr ../rp.mcpack . && cd ..
+          zip -q TaCZ_Bedrock.mcaddon bp.mcpack rp.mcpack
+      - name: Publish release assets
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            bp.mcpack
+            rp.mcpack
+            TaCZ_Bedrock.mcaddon
